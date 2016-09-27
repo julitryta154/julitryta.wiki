@@ -1,0 +1,5 @@
+It is a truly delicious fruit that can be enjoyed in various recipes (not only in the typical Mexican guacamole). It is an excellent complement to improve our intellectual capacities, <a href="http://quicksupplementfact.com/intelleral-reviews/">intelleral reviews</a> as it brings cholesterol  good and healthy fats. With the intake avocado, we will balance the blood flow and oxygen supply to the brain. It also serves to reduce low blood pressure. It is one of the five foods indicated by scientists to have a healthy and productive brain. It is advisable to consume up to half piece per day.
+
+They are most commonly used spices in the kitchen, delicious and they provide an excellent flavor to sauces, vegetables, soups and other dishes. Both provide many properties to improve brain power. intelleral reviews To benefit even more advantages, oil of sage or rosemary is recommended (you can buy or make your own by placing some branches of the aromatic in a glass bowl with olive oil , let macerate for a few days).
+
+http://quicksupplementfact.com/intelleral-reviews/
